@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tailwind-worker",
+  "compatibility_date": "2026-01-31",
+  "main": "./src/index.ts",
+  "compatibility_flags": ["nodejs_compat_v2"]
+}
